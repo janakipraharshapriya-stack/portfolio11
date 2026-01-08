@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="width=device-width, initial-scale=1.0">
+    <title>Praharsha priya Janaki | Frontend Developer </title>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    font-family:"Nunito";
+}
+:root{
+    --first-bg-color:#191f36;
+    --second-bg-color:#262b40;
+    --text-color:#fff;
+    --btn-color:#59b2f4;
+}
+.header{
+    background-color:var(--first-bg-color);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 9%;
+    position:fixed;
+    top:0;
+    left:0;
+    min-width:100vw;
+    z-index:1;
+}
+html{
+    scroll-behavior:smooth;
+}
+.header a{
+    color:var(--text-color);
+}
+.logo{
+    font-size:1.6rem;
+    font-weight:700;
+    cursor:default;
+}
+.navbar{
+    width:45%;
+    display:flex;
+    justify-content:space-around;
+}
+.navbar a{
+    font-size:1rem;
+    font-weight:800;
+}
+.navbar a:hover{
+    color:var(--btn-color);
+}
+section{
+    display:flex;
+    justify-content:space-around;
+    padding:8rem 10% 4rem;
+}
+.home{
+    margin-top: 5rem;
+    padding-bottom: 9rem;
+    background-color:var(--first-bg-color);
+    color:var(--text-color);
+}
+.home-img img{
+    height:45vh;
+    width:20vw;
+    border-radius:50%;
+    animation:FloatImage 3s ease-in-out infinite;
+}
+@keyframes FloatImage{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-2rem);
+    }
+}
+.home-img img:hover{
+    box-shadow:0 0 2rem var(--btn-color);
+}
+.home-content h2{
+    font-size:2.2rem;
+    font-weight:700;
+}
+.home-content h1{
+    font-size:3rem;
+    font-weight:800rem;
+}
+.home-content h2 span{
+    color:var(--btn-color);
+}
+.home-content p{
+    font-weight:500;
+    margin-bottom:1.5rem;
+}
+.social{
+    display:flex;
+    gap:2rem;
+}
+.social a{
+    border:0.2rem solid var(--btn-color);
+    padding:0.7rem;
+    border-radius:50%;
+    margin-bottom:2rem;
+    color:var(--btn-color);
+    height:3rem;
+    width:3rem;
+    font-size:1.3rem;
+    display:flex;
+}
+.social a:hover{
+    background-color:var(--btn-color);
+    color:var(--second-bg-color);
+    box-shadow:0 0 1rem var(--btn-color);
+}
+/*.social a i{
+    font-weight:900;
+    color:var(--btn-color);
+}*/
+.social a i:hover{
+    color:var(--second-bg-color);
+}
+.btn{
+    margin-top:20px;
+    background-color:var(--btn-color);
+    padding:0.7rem 2rem;
+    border-radius:4rem;
+    box-shadow:0 0 2rem var(--btn-color);
+    font-weight:600;
+}
+.btn:hover{
+    box-shadow:none;
+}
+.about{
+    background-color:var(--second-bg-color);
+    display:flex;
+    justify-content:space-around;
+    align-content:center;
+    gap:7rem;
+}
+.about-img img{
+    width:20rem;
+    height:20rem;
+    border-radius:2rem;
+    border:2px solid var(--btn-color);
+    padding:0.4rem;
+
+}
+.about-content{
+    color:var(--text-color);
+}
+.about-content h1{
+    font-size:2.5rem;
+    font-weight:800;
+}
+.about-content h1 span{
+    color:var(--btn-color);
+}
+.about-content h3{
+    font-size:1.5rem;
+    font-weight:700;
+    margin:0.3rem 0;
+}
+.abount-content p{
+    font-size:1.1rem;
+    margin-bottom:2rem;
+    text-align:justify;
+}
+.services{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background-color:var(--first-bg-color);
+    color:var(--text-color);
+}
+.heading{
+    font-size:2.5rem;
+    font-weight:800;
+    margin-bottom:3rem;
+    text-align:center;
+}
+.heading span{
+    color:var(--btn-color);
+}
+.services-content{
+    display:grid;
+    gap:50px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.services-items{
+    text-align:center;
+    background-color:var(--second-bg-color);
+    padding:1.5rem;
+    border-radius:1rem;
+    margin-bottom: 2rem;
+}
+.services-items:hover{
+    outline:2px solid var(--btn-color);
+    transform:scale(1.2);
+    transition-duration:2s;
+}
+.services-items i{
+    font-size:3rem;
+    color:var(--btn-color);
+}
+.services-items h2{
+    margin:1rem 0;
+}
+.service-items p{
+    margin-bottom:2rem;
+}
+.skills{
+    display:flex;
+    flex-direction:column;
+    background-color:var(--first-bg-color);
+    color:var(--text-color);
+}
+.skills-content{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10rem;
+}
+.bars{
+    position:relative;
+    display:flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding:1rem 0;
+}
+.light-bar{
+    position:absolute;
+    bottom:0;
+    height:0.5rem;
+    background-color:var(--text-color);
+    width:100%;
+    border-radius:0.5rem;
+}
+.btn-bar{
+    position:absolute;
+    bottom: 0;
+    background-color:var(--btn-color);
+    height:0.5rem;
+    border-radius:0.5rem;
+}
+.bars h3{
+    font-size:0.9rem;
+}
+.bars span{
+    font-size:0.9rem;
+    color:var(--btn-color);
+}
+.btn-python,.btn-sql{
+    width:90%;
+}
+.btn-django,.btn-tailwind{
+    width:80%;
+}
+.btn-c{
+    width:85%;
+}
+.btn-html, .btn-css{
+    width:95%;
+}
+.btn-js{
+    width:75%;
+}
+.contact{
+    display:flex;
+    flex-direction: column;
+    background-color:var(--first-bg-color);
+    color:var(--text-color);
+}
+form{
+    margin:0 auto;
+    width:65%;
+    text-align:center;
+}
+.box-1 input, .box-2 input{
+    background-color:var(--second-bg-color);
+    padding:1rem;
+    width:49%;
+    border:none;
+    margin-bottom:1rem;
+    border-radius:0.5rem;
+    outline:none;
+}
+textarea{
+    width:100%;
+    background-color:var(--second-bg-color);
+    border:none;
+    outline:none;
+    border-radius:0.5rem;
+    resize:none;
+    margin-bottom:2rem;
+    padding:1rem;
+}
+footer{
+    background-color:var(--second-bg-color);
+    color:var(--text-color);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:2rem 4rem;
+}
+.footer-icon a{
+    background-color:var(--btn-color);
+    padding:1rem;
+    border-radius:0.5rem;
+}
+.footer-icon a i{
+    font-size:1.4rem;
+    color:var(--text-color);
+    font-weight:900;
+}
+    </style>
+    <!--External css-->
+    <link rel="Stylesheet" href="project.css">
+    <!--Icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+</head>
+<body>
+    <!--navbar-->
+    <header class="header">
+        <a href="" class="logo">Portfolio</a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <!--Home section-->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h2>Hi,Myself</h2>
+            <h1>PRAHARSHA PRIYA JANAKI</h1>
+            <h2>And I'm a <span>Frontend Developer</span> </h2>
+            <p>I am a frontend developer focused on building clean, responsive, and user-friendly web interfaces.
+I work with HTML, CSS, JavaScript, and React to convert designs into functional websites.
+I care about layout accuracy, performance, and cross-browser compatibility, and I continuously improve my skills by building real projects.</p>
+            <div class="social">
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
+            <a href="#" class="btn">Download CV</a>
+        </div>
+        <div class="home-img">
+            <img src=C:\Users\praharshapriya\Desktop\frontend\image.jpg alt="">
+        </div>
+    </section>
+    <!--About section-->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src=C:\Users\praharshapriya\Desktop\frontend\image2.jpg alt="">
+        </div>
+        <div class="about-content">
+            <h1>About <span>Me</span> </h1>
+            <h3>Frontend Developer</h3>
+            <p>I am a frontend developer passionate about creating responsive and visually clean web applications. I specialize in HTML, CSS, JavaScript, and React, and I enjoy building reusable UI components and interactive user interfaces.
+
+My approach to frontend development focuses on clean code, performance, and usability. I actively practice by developing projects that strengthen my understanding of layouts, JavaScript logic, and modern frontend workflows.</p><br><br>
+            <a href="#" class="btn">Read more</a>
+        </div>
+    </section>
+    <!--Service Section-->
+    <section class="services" id="services">
+        <h1 class="heading">My <span>Services</span> </h1>
+        <div class="services-content">
+            <div class="services-items">
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Delopment</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis amet atque nobis, sunt officia ratione aperiam vitae explicabo voluptatibus sequi tempore possimus dolor. Commodi qui quod pariatur ullam! At, consequatur!</p><br>
+                <a href="#" class="btn">Read more</a>
+            </div>
+            <div class="services-items">
+                <i class="fa-brands fa-database"></i>
+                <h2>Database Development</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nisi quia sint sit fuga aut tenetur quibusdam enim, harum libero totam. Impedit natus soluta officiis accusamus delectus omnis, amet eaque! Consequatur?</p><br>
+                <a href="#" class="btn">Read more</a>
+            </div>   
+            <div class="services-items">
+                <i class="fa-brands fa-python"></i>
+                <h2>Python Development</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nisi quia sint sit fuga aut tenetur quibusdam enim, harum libero totam. Impedit natus soluta officiis accusamus delectus omnis, amet eaque! Consequatur?</p><br>
+                <a href="#" class="btn">Read more</a>
+            </div>    
+        </div>
+    </section>
+    <!--Skills Section-->
+    <section class="skills" id="skills">
+        <h1 class="heading">My <span>Skills</span> </h1>
+        <div class="skills-content">
+            <div class="skills-item-1">
+                <div class="bars">
+                    <h3>Python</h3>
+                    <span>90%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar btn-python"></div>
+                </div>
+                <div class="bars">
+                    <h3>Django</h3>
+                    <span>80%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar btn-django"></div>
+                </div>
+                <div class="bars">
+                    <h3>SQL</h3>
+                    <span>90%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar btn-sql"></div>
+                </div>
+                <div class="bars">
+                    <h3>C</h3>
+                    <span>85%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar btn-c"></div>
+                </div>
+            </div>
+            <div class="skills-item-2">
+                <div class="bars">
+                    <h3>HTML</h3>
+                    <span>95%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar btn-html"></div>
+                </div>
+                <div class="bars">
+                    <h3>CSS</h3>
+                    <span>95%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar btn-css"></div>
+                </div>
+                    <div class="bars">
+                    <h3>Javascript</h3>
+                    <span>75%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar btn-js"></div>
+                </div>
+                <div class="bars">
+                    <h3>Tailwindcss</h3>
+                    <span>80%</span>
+                    <div class="light-bar"></div>
+                    <div class="btn-bar btn-tailwind"></div>
+                </div>
+            </div>
+        </div>        
+    </section>
+    <!--Contact-->
+    <section class="contact" id="contact">
+        <h1 class="heading">Contact <span>Me</span> </h1>
+        <form>
+            <div class="box-1">
+                <input type="text"  placeholder="Enter your Name">
+                <input type="email" placeholder="Enter Email">
+            </div>
+            <div class="box-2">
+                <input type="number" placeholder="Enter your Mobile">
+                <input type="text" placeholder="Enter Subject">
+            </div>
+            <textarea cols="30" row="10" placeholder="Your Message"></textarea>
+            <a href="#" class="btn">Send Messages</a>
+        </form>
+    </section>
+    <!--Footer-->
+    <footer>
+        <div class="footer-content">
+            <p>Copyright @ 2026 by priya | All Rights Reserved</p>
+        </div>
+        <div class="footer-icon">
+            <a href="#home"><i class="fa-solid fa-angles-up"></i></a>
+        </div>
+    </footer>  
+</body>
+</html>
